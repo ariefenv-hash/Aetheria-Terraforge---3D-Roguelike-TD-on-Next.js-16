@@ -11,6 +11,8 @@ export interface RunConfig {
   biome: 'alpine' | 'volcano' | 'marsh' | 'crystal_abyss';
   difficulty: Difficulty;
   endlessMode: boolean;
+  /** 每日挑战种子；与 GameState 构造第四参 dailySeed?: string 对齐。 */
+  dailySeed?: string;
 }
 
 interface StartMenuProps {

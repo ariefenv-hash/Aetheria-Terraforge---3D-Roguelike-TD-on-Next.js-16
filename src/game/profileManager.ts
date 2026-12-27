@@ -110,7 +110,8 @@ class ProfileManager {
     } catch {
       this.cache = { ...DEFAULT_PROFILE };
     }
-    return this.cache;
+    // 上面所有分支都已为 cache 赋值；此处只做类型收窄，无行为变化。
+    return this.cache ?? { ...DEFAULT_PROFILE };
   }
 
   public save(profile: PlayerProfile) {
